@@ -73,6 +73,12 @@
       "label": "Nov 27, 2026",
       "path": "2026-11-27.json",
       "source": "native"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Dec 4, 2026",
+      "path": "2026-12-04.json",
+      "source": "native"
     }
   ]
 }
